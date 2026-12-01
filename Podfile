@@ -1,3 +1,7 @@
+# IDmission's public specs repo first, then CocoaPods trunk for everything else.
+source 'https://github.com/idmission/cocoapods-specs.git'
+source 'https://cdn.cocoapods.org/'
+
 # Uncomment the next line to define a global platform for your project
  platform :ios, '15.6'
 
@@ -6,10 +10,8 @@ target 'LivenessSDK2Sample' do
   use_frameworks!
 
   # Pods for LivenessSDK2Sample
-    pod 'IDentityLivenessSDK2.0', :git => 'https://gitlab.idmission.com/apps/sdk2.0/ios/cocoapods/identitylivenesssdk2.0.git', :tag => '11.1.2.2.2'
-    pod 'IDentityLivenessModels', :git => 'https://gitlab.idmission.com/apps/sdk2.0/ios/cocoapods/identitylivenesssdk2.0.git', :tag => '11.1.2.2.2'
-    pod 'GoogleMLKit/FaceDetection'
-    pod 'GZIP'
+    pod 'IDentityLivenessSDK2.0', '11.1.19.2.5'
+    pod 'IDentityLivenessModels', '11.1.19.2.5'
 
 end
 
@@ -31,18 +33,3 @@ post_install do |installer|
         end
     end
 end
-
-# install! 'cocoapods',
-#   :git => {
-#     :shallow_clone => false
-#   }
-
-# platform :ios, '12.0'
-# use_frameworks!
-
-# target 'YourAppTargetName' do
-#   # Example of your private pod
-#   pod 'IDentityLivenessSDK2.0', :git => 'https://gitlab.idmission.com/apps/sdk2.0/ios/cocoapods/IDentityLivenessSDK2.0.git', :tag => '10.1.16.2.2'
-#   pod 'IDentityLiteModels', :git => 'https://gitlab.idmission.com/apps/sdk2.0/ios/cocoapods/IDentityLivenessSDK2.0.git', :tag => '10.1.16.2.2'
-#   # Add other dependencies here
-# end

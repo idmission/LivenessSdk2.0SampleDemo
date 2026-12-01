@@ -152,7 +152,6 @@
 				0CA76ABD281C236800B23630 /* Resources */,
 				0CA76ADE281C2A0E00B23630 /* Embed Frameworks */,
 				616F2AB47246A6B77E81B8A9 /* [CP] Embed Pods Frameworks */,
-				3AA53887988A943F63DDF4C0 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -211,23 +210,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		3AA53887988A943F63DDF4C0 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-LivenessSDK2Sample/Pods-LivenessSDK2Sample-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-LivenessSDK2Sample/Pods-LivenessSDK2Sample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LivenessSDK2Sample/Pods-LivenessSDK2Sample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		5D8D7DE93EBACC14B7BC8824 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
